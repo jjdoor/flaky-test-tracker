@@ -1,0 +1,31 @@
+{
+  "name": "flaky-test-tracker",
+  "version": "0.1.0",
+  "description": "Local pass/fail history tracker that finds flaky tests by flip rate and lets you quarantine them.",
+  "bin": {
+    "flaky-tracker": "bin/flaky-tracker.js"
+  },
+  "main": "src/cli.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.3.0"
+  },
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "flaky-test",
+    "testing",
+    "ci",
+    "quarantine",
+    "test-tracker"
+  ],
+  "license": "MIT",
+  "author": "",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
